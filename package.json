@@ -1,0 +1,21 @@
+{
+  "name": "devnotes",
+  "version": "1.0.0",
+  "description": "Terminal-based developer notebook — create/edit/search notes, tag system, export to markdown, link between notes",
+  "main": "src/index.js",
+  "bin": {
+    "devnotes": "./src/index.js",
+    "dn": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["notes", "notebook", "cli", "terminal", "markdown", "developer-tools"],
+  "author": "DarnOsint",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "uuid": "^9.0.0"
+  }
+}
